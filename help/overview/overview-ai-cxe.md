@@ -16,14 +16,16 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '500'
-ht-degree: 5%
+source-wordcount: '576'
+ht-degree: 6%
 ---
 # Informazioni sull’IA in CX Enterprise
 
-Le applicazioni Adobe CX Enterprise utilizzano l&#39;intelligenza artificiale in due modi complementari: **intelligenza artificiale generativa**, alla quale si richiede direttamente di creare contenuti o di ricevere una risposta, e **intelligenza artificiale generica**, che pianifica ed esegue attività in più passaggi per conto dell&#39;utente, con la supervisione dell&#39;utente. Gli argomenti seguenti descrivono in generale dove ogni tipo di intelligenza artificiale è disponibile in CX Enterprise.
+[!DNL CX Enterprise Coworker] è il compagno di squadra di Adobe per l&#39;esperienza dei clienti e il lavoro di marketing: descrivi un obiettivo e Coworker pianifica, esegue e convalida il lavoro nelle applicazioni Adobe, con la tua supervisione. Il motore di orchestrazione di Coworker è un’evoluzione di Adobe Experience Platform Agent Orchestrator e funziona insieme, anziché sostituire, gli agenti Experience Platform specializzati già disponibili nelle applicazioni con licenza. Le applicazioni Adobe CX Enterprise utilizzano l&#39;intelligenza artificiale in due modi complementari: **intelligenza artificiale generativa**, alla quale si richiede direttamente di creare contenuti o di ricevere una risposta, e **intelligenza artificiale generica**, che pianifica ed esegue attività in più passaggi per conto dell&#39;utente, con la supervisione dell&#39;utente.
+
+Gli argomenti seguenti descrivono dove l’intelligenza artificiale generativa e agentica è attualmente disponibile in CX Enterprise e come si relazionano Coworker, l’Assistente all’intelligenza artificiale e gli agenti Experience Platform.
 
 ## Argomenti trattati in questa sezione
 
@@ -52,4 +54,4 @@ L’Assistente AI e gli agenti Experience Platform danno priorità a privacy, si
 1. Leggi **Consumo crediti AI** per capire come l&#39;utilizzo si traduce in costo, in modo da poter impostare le aspettative con finanza e approvvigionamento.
 1. Configura le autorizzazioni del dashboard **Monitoraggio di IA per l&#39;agente** per il tuo team di governance, in modo che l&#39;adozione e l&#39;utilizzo siano visibili dal primo giorno.
 1. Leggi **Trasparenza dei contenuti di IA generativa** per capire quali divulgazioni vengono applicate automaticamente ai contenuti generati dall&#39;intelligenza artificiale pubblicati dai tuoi team.
-1. Rivolgiti al tuo amministratore di Adobe per completare i requisiti di accesso **Prima di iniziare**, quindi indirizza gli utenti a [AI nelle applicazioni CX Enterprise](../home.md) per indicazioni pratiche su Assistente IA, Agent Orchestrator e CX Enterprise Coworker.
+1. Rivolgiti al tuo amministratore di Adobe per completare i requisiti di accesso **Prima di iniziare**, quindi indirizza gli utenti a [IA nelle applicazioni CX Enterprise](../home.md) per indicazioni pratiche su Assistente IA, Agent Orchestrator e CX Enterprise [Collaboratore](https://experienceleague.adobe.com/it/docs/coworker/content/home).
