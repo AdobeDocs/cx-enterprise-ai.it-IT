@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 9dab42a742d258dd7d3dea3ae555a6f8b3ecac9b
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '800'
+source-wordcount: '797'
 ht-degree: 4%
 ---
 # IA nelle applicazioni CX Enterprise
@@ -41,7 +41,7 @@ Questa guida presenta le funzionalità di intelligenza artificiale disponibili i
 - [Trasparenza dei contenuti di IA generativa](./content-transparency.md) spiega in che modo Adobe associa automaticamente i metadati C2PA ai contenuti generati e modificati da GenAI nelle applicazioni CX Enterprise.
 - [Gli strumenti per agenti di CX Enterprise](https://experienceleague.adobe.com/it/docs/cx-enterprise-agentic-tools/using/overview) includono ulteriori competenze e strumenti per agenti che estendono gli agenti di CX Enterprise (esercitazioni video).
 
-## Collaboratore
+## Coworker
 
 Coworker è un’evoluzione dell’Assistente all’intelligenza artificiale che automatizza l’esperienza del cliente e i flussi di lavoro di marketing, consentendo al team di concentrarsi sugli obiettivi aziendali anziché sull’esecuzione di routine. Invece di fare una domanda alla volta, descrivi un obiettivo. Il collaboratore pianifica, esegue, convalida e restituisce il lavoro completato per l’approvazione. Ulteriori informazioni su [Adobe for Business](https://business.adobe.com/it/products/cx-enterprise-coworker.html).
 
@@ -72,7 +72,6 @@ Per informazioni su come spostarsi nell&#39;interfaccia, leggere la [Guida dell&
 I seguenti agenti Experience Platform sono documentati in questa guida:
 
 - [Agente Audience](./agents/audience.md)
-- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Agente di sperimentazione](./agents/agent-experiment.md)
 - [Agente di individuazione campi](./agents/field-discovery-agent.md)
 - [Journey Agent](./agents/ajo-agent.md)
