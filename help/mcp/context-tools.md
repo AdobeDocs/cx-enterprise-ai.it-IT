@@ -1,21 +1,21 @@
 ---
-title: Strumenti contestuali di sessione in CX Customer Gateway
-description: Scopri gli strumenti di base che consentono di impostare il contesto dell’organizzazione, della sandbox e della visualizzazione dati per tutte le chiamate allo strumento CX Customer Gateway.
+title: Strumenti contestuali di sessione in CX Coworker Gateway
+description: Scopri gli strumenti di base che consentono di impostare il contesto dell’organizzazione, della sandbox e della visualizzazione dati per tutte le chiamate allo strumento CX Coworker Gateway.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '656'
+source-wordcount: '653'
 ht-degree: 0%
 ---
-# Strumenti contestuali di sessione in Adobe CX Customer Gateway {#mcp-core}
+# Strumenti contestuali di sessione in Adobe CX Coworker Gateway {#mcp-core}
 
-Adobe CX Customer Gateway include una serie di strumenti contestuali di sessione che definiscono l&#39;organizzazione Adobe, la sandbox di Adobe Experience Platform e la visualizzazione dati di Customer Journey Analytics in cui operano tutti gli altri strumenti di prodotto. Non è richiesta alcuna licenza o abilitazione aggiuntiva. Questi strumenti sono disponibili per ogni utente autenticato dopo la connessione al server [CX Gateway Desktop remoto](overview.md).
+Adobe CX Coworker Gateway include un set di strumenti contestuali di sessione che stabiliscono l’organizzazione Adobe, la sandbox di Adobe Experience Platform e la visualizzazione dati di Customer Journey Analytics in cui operano tutti gli altri strumenti di prodotto. Non è richiesta alcuna licenza o abilitazione aggiuntiva. Questi strumenti sono disponibili per ogni utente autenticato dopo la connessione al [server gateway di CX Coworker](overview.md).
 
 ## Funzionamento del contesto {#mcp-core-how}
 
-Il gateway di lavoro CX include ogni chiamata allo strumento in un&#39;unica organizzazione Adobe attiva. Inoltre, i requisiti di contesto dipendono dal prodotto:
+CX Coworker Gateway effettua ogni chiamata allo strumento in un’organizzazione Adobe attiva. Inoltre, i requisiti di contesto dipendono dal prodotto:
 
-- **I prodotti basati su Experience Platform** — [Gli strumenti Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md) funzionano all&#39;interno di una sandbox Experience Platform. Imposta la sandbox una volta per sessione con `core-set_sandbox`; tutte e tre le condividono.
+- **I prodotti basati su Experience Platform** - [!DNL Real-Time CDP], [gli strumenti Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md) operano all&#39;interno di una sandbox Experience Platform. Imposta la sandbox una volta per sessione con `core-set_sandbox`; tutte e tre le condividono.
 - **Altri prodotti** — I prodotti non generati su Experience Platform non utilizzano il contesto sandbox. Ad esempio, gli strumenti [Customer Journey Analytics](cja-mcp.md) vengono risolti in una visualizzazione dati e gli strumenti [Adobe Analytics](analytics-mcp.md) in suite di rapporti.
 
 Imposta il contesto una sola volta all’inizio di una sessione: i singoli strumenti di prodotto non cambiano organizzazioni, sandbox o visualizzazioni dati a metà sessione.
