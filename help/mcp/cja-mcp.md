@@ -1,20 +1,20 @@
 ---
-title: Strumenti Customer Journey Analytics in CX Customer Gateway
-description: Scopri quali strumenti Adobe Customer Journey Analytics sono disponibili tramite Adobe CX Customer Gateway.
+title: Strumenti Customer Journey Analytics in CX Coworker Gateway
+description: Scopri quali strumenti Adobe Customer Journey Analytics sono disponibili tramite Adobe CX Coworker Gateway.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 3%
+source-wordcount: '670'
+ht-degree: 4%
 ---
 
-# Strumenti Customer Journey Analytics in Adobe CX Customer Gateway {#cja-mcp}
+# Strumenti Customer Journey Analytics in Adobe CX Coworker Gateway {#cja-mcp}
 
-Utilizza gli strumenti del prodotto Customer Journey Analytics per esplorare le visualizzazioni dati, individuare dimensioni e metriche, eseguire rapporti e gestire componenti di analisi selezionati da un client compatibile con MCP. Questi strumenti sono disponibili tramite [CX Coworker Gateway](overview.md) quando l&#39;account dispone della licenza Customer Journey Analytics e delle autorizzazioni necessarie.
+Utilizza gli strumenti del prodotto Customer Journey Analytics per esplorare le visualizzazioni dati, individuare dimensioni e metriche, eseguire rapporti e gestire componenti di analisi selezionati da un client compatibile con MCP. Questi strumenti sono disponibili tramite [CX Coworker Gateway](overview.md) quando il tuo account dispone della licenza e delle autorizzazioni Customer Journey Analytics richieste.
 
 >[!AVAILABILITY]
 >
->Gli strumenti Customer Journey Analytics sono disponibili per i clienti con una licenza Customer Journey Analytics. L&#39;accesso è controllato dall&#39;autorizzazione di accesso **MCP** in Adobe Admin Console. Vedere [Accedere agli strumenti di Gateway aziendale CX](access.md).
+>Gli strumenti Customer Journey Analytics sono disponibili per i clienti con una licenza Customer Journey Analytics. L&#39;accesso è controllato dall&#39;autorizzazione di accesso **MCP** in Adobe Admin Console. Consulta [Accedere agli strumenti di CX Coworker Gateway](access.md).
 
 ## Funzionalità principali {#mcp-capabilities}
 
@@ -28,7 +28,7 @@ Gli strumenti Customer Journey Analytics supportano flussi di lavoro di analisi 
 
 >[!IMPORTANT]
 >
->A differenza degli strumenti di sola lettura [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md), gli strumenti di Customer Journey Analytics includono operazioni di scrittura. Possono creare e aggiornare segmenti, metriche calcolate, intervalli di date, progetti e tipi di pubblico. Rivedi e convalida tutte le modifiche avviate da MCP prima di fare affidamento su di esse.
+>A differenza degli strumenti di sola lettura [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md), gli strumenti di Customer Journey Analytics includono operazioni di scrittura. Possono creare e aggiornare segmenti, metriche calcolate, intervalli di date, progetti e tipi di pubblico. Rivedi e convalida tutte le modifiche avviate da MCP prima di fare affidamento su di esse.
 
 ## Strumenti disponibili {#mcp-tools}
 
