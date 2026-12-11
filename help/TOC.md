@@ -5,9 +5,9 @@ user-guide-description: Scopri come creare, configurare, integrare ed estendere 
 description: Scopri gli strumenti di intelligenza artificiale in CX Enterprise. Migliora la tua conoscenza del prodotto e acquisisci informazioni operative utilizzando l’intelligenza artificiale in CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
+source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
 workflow-type: tm+mt
-source-wordcount: '215'
+source-wordcount: '218'
 ht-degree: 21%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 21%
 - Agente AI {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Agente Audience](./agents/audience.md)
+  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Agente di gestione dati](./agents/data-management.md)
   - [Agente esperimento](./agents/agent-experiment.md)
   - [Agente di individuazione campi](./agents/field-discovery-agent.md)
