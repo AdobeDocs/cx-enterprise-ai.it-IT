@@ -6,9 +6,7 @@ source-git-commit: 04fd79b306242d9fab4d0115ef3ac49e1c36401e
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 1%
-
 ---
-
 # Data Engineering Agent
 
 &lt;!—!— QUESTA È UNA BOZZA - NOTA CHE hidefromtoc è ora controllato nel file TOC.md, non nell&#39;articolo. --->
