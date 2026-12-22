@@ -62,4 +62,4 @@ ht-degree: 0%
 >
 >Journey Agent è stato dichiarato obsoleto e sostituito da Adobe CX Enterprise Coworker. Questa pagina non viene più mantenuta.
 
-Per creare, analizzare e ottimizzare i percorsi in Adobe Journey Optimizer con linguaggio naturale, consulta invece la documentazione di [Collaboratore in Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"}. Per una panoramica dell&#39;interfaccia di Chat con i collaboratori, consulta la [Guida dell&#39;interfaccia utente di Chat con i collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per creare, analizzare e ottimizzare i percorsi in Adobe Journey Optimizer con linguaggio naturale, consulta invece la documentazione di [Collaboratore in Journey Optimizer](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/coworker/coworker){target="_blank"}. Per una panoramica dell&#39;interfaccia di Chat con i collaboratori, consulta la [Guida dell&#39;interfaccia utente di Chat con i collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
