@@ -1,22 +1,22 @@
 ---
-title: Agente di gestione dati per Adobe Experience Platform
-description: Scopri come utilizzare l’agente di gestione dati in CX Coworker per trovare e analizzare i set di dati di Adobe Experience Platform e gestire i criteri di conservazione dei data lake.
-source-git-commit: 8e28bb38bd27c1e57ac7c62f74196d146d8519ca
+title: Competenze degli agenti di gestione dati
+description: Scopri come utilizzare le competenze degli agenti di gestione dati in CX Coworker per trovare e analizzare i set di dati di Adobe Experience Platform e gestire i criteri di conservazione dei data lake.
+source-git-commit: 10195f0a847f11c0c4f7240a0f232c1d1cbe4968
 workflow-type: tm+mt
-source-wordcount: '1036'
+source-wordcount: '1032'
 ht-degree: 3%
 ---
-# Agente di gestione dati
+# Competenze degli agenti di gestione dati {#data-management-agent}
 
 >[!AVAILABILITY]
 >
->L’agente di gestione dati è disponibile per tutti i clienti con accesso ad Adobe CX Enterprise Coworker.
+>Le competenze degli agenti di gestione dati sono disponibili per tutti i clienti con accesso ad Adobe CX Enterprise Coworker.
 
-Per comprendere e gestire la conservazione del data lake per i set di dati Experience Event, utilizza Data Management Agent in CX Coworker. Con la crescita dei set di dati Experience Event nel data lake di Adobe Experience Platform, il completamento delle query e dei processi a valle può richiedere più tempo, mentre i requisiti di conservazione diventano più difficili da gestire. Descrivi cosa desideri realizzare in linguaggio naturale. L’agente di gestione dati trova i set di dati Experience Event rilevanti, analizza il modo in cui vengono utilizzati attivamente e modella la quantità di dati che un periodo di conservazione proposto influirebbe. Quando sei pronto ad agire, ti consente di impostare, modificare o rimuovere un criterio di conservazione e richiede la tua conferma prima di qualsiasi modifica.
+Per comprendere e gestire la conservazione del data lake per i set di dati Experience Event, utilizza le competenze degli agenti di gestione dati in CX Coworker. Con la crescita dei set di dati Experience Event nel data lake di Adobe Experience Platform, il completamento delle query e dei processi a valle può richiedere più tempo, mentre i requisiti di conservazione diventano più difficili da gestire. Descrivi cosa desideri realizzare in linguaggio naturale. Le abilità trovano i set di dati Experience Event rilevanti, analizzano il modo in cui vengono utilizzati attivamente e modellano la quantità di dati che influirebbe un periodo di conservazione proposto. Quando sei pronto ad agire, ti aiutano a impostare, modificare o rimuovere un criterio di conservazione e ti chiedono la conferma prima di qualsiasi modifica.
 
-## Funzionamento dell&#39;agente di gestione dati {#what-the-data-management-agent-can-do}
+## Quali sono le competenze degli agenti di gestione dati in grado di svolgere {#what-the-data-management-agent-can-do}
 
-L’agente di gestione dati fornisce quattro competenze.
+Sono disponibili le seguenti quattro competenze dell’agente di gestione dati.
 
 >[!NOTE]
 >
@@ -31,7 +31,7 @@ L’agente di gestione dati fornisce quattro competenze.
 
 ## Ambito: conservazione dei data lake rispetto ad altri strumenti di gestione dati {#scope}
 
-Utilizza Data Management Agent quando devi trovare e analizzare i set di dati di Experience Event e impostare, modificare o rimuovere un criterio di conservazione del data lake.
+Utilizza le competenze degli agenti di gestione dati quando devi trovare e analizzare i set di dati di Experience Event e impostare, modificare o rimuovere un criterio di conservazione del data lake.
 
 Se non si è sicuri che i criteri di conservazione del data lake siano l&#39;opzione giusta per l&#39;obiettivo, vedere [Scegliere la funzionalità di gestione del ciclo di vita dei dati appropriata](https://experienceleague.adobe.com/it/docs/experience-platform/data-lifecycle/choose-a-capability) per confrontare le opzioni di conservazione ed eliminazione disponibili.
 
@@ -47,36 +47,36 @@ Queste abilità non gestiscono le seguenti funzionalità correlate:
 Prima di iniziare, assicurati di avere:
 
 - Accedi a Adobe Experience Platform e alla sandbox che contiene i set di dati da rivedere.
-- Le autorizzazioni Adobe Experience Platform necessarie per i set di dati e le azioni di conservazione che desideri utilizzare. L’agente di gestione dati utilizza le autorizzazioni Experience Platform esistenti e non concede l’accesso aggiuntivo. Per informazioni sul funzionamento delle autorizzazioni e dei ruoli di Adobe Experience Platform, vedere [Panoramica sul controllo degli accessi](https://experienceleague.adobe.com/it/docs/experience-platform/access-control/home).
+- Le autorizzazioni Adobe Experience Platform necessarie per i set di dati e le azioni di conservazione che desideri utilizzare. Le abilità degli agenti di gestione dati utilizzano le autorizzazioni Experience Platform esistenti e non concedono accesso aggiuntivo. Per informazioni sul funzionamento delle autorizzazioni e dei ruoli di Adobe Experience Platform, vedere [Panoramica sul controllo degli accessi](https://experienceleague.adobe.com/it/docs/experience-platform/access-control/home).
 - Il plug-in Adobe CXO installato in CX Coworker.
 
 Per istruzioni sull&#39;installazione dei plug-in, consulta la [Guida dell&#39;interfaccia utente di Coworker](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide).
 
-## Utilizzare Data Management Agent {#use-the-data-management-agent}
+## Utilizzare le competenze degli agenti di gestione dati {#use-the-data-management-agent}
 
-Interagisci con Data Management Agent tramite CX Coworker utilizzando il linguaggio naturale. Descrivi il tuo obiettivo, quindi perfeziona i risultati con domande di follow-up.
+Interagisci con le competenze degli agenti di gestione dati tramite CX Coworker utilizzando il linguaggio naturale. Descrivi il tuo obiettivo, quindi perfeziona i risultati con domande di follow-up.
 
 >[!NOTE]
 >
 >Prima di iniziare, assicurati di lavorare nella sandbox che contiene i set di dati da rivedere.
 
-Per utilizzare Data Management Agent:
+Per utilizzare le competenze degli agenti di gestione dati:
 
 1. Passa a **[!UICONTROL CX Coworker]**. Per informazioni dettagliate sull&#39;accesso, vedere la [Guida all&#39;interfaccia utente di Collaborator](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide).
 1. Immettere una richiesta che descriva ciò che si desidera eseguire.
 1. Rivedi i risultati e utilizza le domande di follow-up per continuare la tua indagine.
 
-Se una richiesta modifica un criterio di conservazione di un data lake, Data Management Agent mostra l’impatto proposto e richiede la tua conferma prima di applicare la modifica.
+Se una richiesta modifica un criterio di conservazione di un data lake, le abilità mostrano l’impatto proposto e richiedono la tua conferma prima di applicare la modifica.
 
 Per un flusso di lavoro end-to-end per l&#39;identificazione dei set di dati, l&#39;analisi dell&#39;impatto di utilizzo e conservazione e la gestione dei criteri di conservazione dei data lake, vedere [Gestione della conservazione dei data lake](https://experienceleague.adobe.com/it/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
-## Funzionamento di Data Management Agent {#how-the-data-management-agent-works}
+## Funzionamento delle competenze degli agenti di gestione dati {#how-the-data-management-agent-works}
 
-Data Management Agent utilizza calcoli deterministici per analizzare l’utilizzo dei set di dati, in modo che gli stessi input producano lo stesso livello di utilizzo. Inoltre, calcola l’impatto sulla conservazione a livello di programmazione anziché affidarsi a stime generate dall’intelligenza artificiale. L’impatto sulla conservazione rimane un’approssimazione perché si basa sulla distribuzione per età dei dati. L’agente recupera i dati direttamente dai servizi Adobe Experience Platform per fornire informazioni aggiornate sui set di dati.
+Le competenze degli agenti di gestione dati utilizzano calcoli deterministici per analizzare l’utilizzo dei set di dati, in modo che gli stessi input producano lo stesso livello di utilizzo. Calcolano inoltre l’impatto sulla conservazione a livello di programmazione, anziché affidarsi a stime generate dall’intelligenza artificiale. L’impatto sulla conservazione rimane un’approssimazione perché si basa sulla distribuzione per età dei dati. Le abilità recuperano i dati direttamente dai servizi Adobe Experience Platform per fornire informazioni aggiornate sui set di dati.
 
 ## Limitazioni {#limitations}
 
-Data Management Agent è in grado di identificare i set di dati potenzialmente idonei per un criterio di conservazione del data lake, ma non decide se un set di dati ne richiede uno. Non applica, modifica o rimuove un criterio di conservazione senza la tua esplicita conferma.
+Le competenze degli agenti di gestione dati possono identificare i set di dati che possono essere idonei per un criterio di conservazione di un data lake, ma non decidono se un set di dati ne richiede uno. Non applicano, modificano o rimuovono un criterio di conservazione senza la tua esplicita conferma.
 
 ## Passaggi successivi {#next-steps}
 
